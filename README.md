@@ -2,6 +2,8 @@
 
 GitHubの画面表示を日本語化するユーザースクリプトです。[Tampermonkey](https://www.tampermonkey.net/) での利用を想定しています。
 
+![screenshot2](./images/screenshot2.png)
+
 > [!NOTE]
 > 非公式のスクリプトです。GitHub, Inc. とは関係ありません。
 

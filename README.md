@@ -30,19 +30,12 @@ ChromeやEdgeで動かない場合は、拡張機能の管理画面で「ユー�
 - `https://github.com/*`
 - `https://gist.github.com/*`
 
-## 翻訳を追加する
+## 翻訳を追加して欲しい場合
 
 1. 英語が残っているページを開きます。
 2. Tampermonkeyのアイコンから「未翻訳の単語をコピー」を選びます。
-3. `locales/ja.json` の `dict` に、`"英語（小文字）": "日本語"` の形式で追加します。
-
-```json
-"new issue": "新しいイシュー",
-"settings": "設定"
-```
-
-コピーされる一覧は `英語=` の形式なので、JSONの形式に書き直してください。辞書を公開して利用者に反映するときは、`github-ja.user.js` の `@version` も上げてください。数字や名前が入る文言は、スクリプトの `PATTERNS` に正規表現で追加します。
-
+3. `イシュー(issues)` から新しいイシューを作成しコピーしたものを張り付けてくれると助かります。
+   [https://github.com/ModderOwO/github-i18n-plugin-ja/issues](https://github.com/ModderOwO/github-i18n-plugin-ja/issues)
 > [!WARNING]
 > コピーした一覧には、ユーザー名や非公開の情報が含まれることがあります。IssueやPull requestに貼る前に、内容を確認してください。
 
